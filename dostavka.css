@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+.a1{
+    display: flex;
+    gap: 30px;
+    color: gray;
+}
+.a2{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.a3{
+    background-color: #8BAC3E;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 20px;
+}
+.a4{
+    font-weight: 600;
+}
