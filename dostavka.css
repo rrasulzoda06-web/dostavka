@@ -87,7 +87,87 @@ header{
     border-radius: 20px;
     background-color: #F2F2F2;
 }
-
+.se{
+    max-width: 1400px;
+    margin: auto;
+    padding-top: 200px;
+    padding-left: 150px;
+    padding-bottom: 100px;
+}
+.se h1{
+    font-size: 60px;
+}
+.c10{
+    color: #8BAC3E;
+}
+.see{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.see1{
+    padding: 50px 80px;
+    border-radius: 20px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.a11{
+    background-color: #F0FEEB;
+}
+.a12{
+    background-color: #EAEEFA;
+}
+.a13{
+    background-color: #F9EEF3;
+}
+.a14{
+    background-color: #F3F7D9;
+}
+.see2{
+    padding: 50px 80px;
+    border-radius: 20px;
+    height: 100px;
+    background-color: #E4F2F4;
+    text-align: center;
+}
+.see3{
+    padding: 50px 87px;
+    border-radius: 20px;
+    height: 80px;
+    background-color: #F0FEEB;;
+}
+.sese{
+    padding-right: 220px;
+    text-align: end; 
+}
+.rsm{
+    padding-bottom: 15px;
+}
+.c4{
+    background-color: #8BAC3E;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 20px;
+}
+.c6{
+    margin-right: 20px;
+}
+.c1{
+    font-weight: 600;
+    padding-bottom: 5px;
+}
+.c3{
+    background-color: white;
+    color: black;
+    border-radius: 50%;
+    padding: 3px 7px;
+    font-weight: 800;
+}
 
 
 
@@ -124,7 +204,7 @@ header{
     }
     .b h1{
         order: 1;
-        font-size: 35px;
+        font-size: 24px;
         width: 80%;
     }
     .bb{
@@ -161,5 +241,49 @@ header{
         font-size: 12px;
         padding: 8px 20px;
         width: auto;
+    }
+    .se{
+        padding-left: 20px;
+        padding-top: 50px;
+        height: auto;
+        margin-bottom: 100px;
+    }
+    .se h1{
+        font-size: 24px;
+        padding: 0;
+    }
+    .sese{
+        display: none;  
+    }
+    .a11{
+        display: none;
+    }
+    .see2{
+        display: none;
+    }
+    .see{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        height: auto;
+        padding: 15px 0;
+        overflow: hidden;
+    }
+    .a12{
+        padding-left: 130px;
+    }
+    .a13{
+        padding: 0px 80px;
+    }
+    .see1{
+        height: 150px;
+        text-align: center;
+    }
+    .see3{
+        height: 150px;
+    }
+    .a14{
+        display: none;
     }
 }
