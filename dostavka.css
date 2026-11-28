@@ -231,8 +231,69 @@ header{
     padding: 15px 35px;
     border-radius: 30px;
 }
-
-
+.panj{
+    max-width: 1200px;
+    margin: auto;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    background-color: #ecf5e7;
+    padding: 50px;
+    border-radius: 20px;
+}
+.panj p{
+    color: gray;
+}
+.f11 {
+    display: flex;
+    gap: 20px;
+}
+.a30{
+    color: white;
+    background-color: #8BAC3E;
+    border-radius: 50%;
+    padding: 5px;
+}
+.f p{
+    color: gray;
+}
+.ff, .fff, .ffff{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.fff h3, .ff h3, .ffff h3{
+    padding-bottom: 20px;
+}
+.ff2{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+input{
+    padding: 6px 20px;
+    border-radius: 5px;
+    border: none;
+    border: 1px solid black;
+}
+.l{
+    background-color: #8BAC3E;
+    color: white;
+    padding: 5.6px 10px;
+    border-radius: 5px;
+    position: absolute;
+    right: 18px;
+}
+.ll{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+    color: gray;
+}
+.okhir{
+    display: none;
+}
 
 
 
@@ -372,5 +433,17 @@ header{
     }
     .d5, .d6, .d7, .d8 {
         display: none;
+    }
+    .panj{
+        display: none;
+    }
+    .okhir{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+        color: gray;
+        padding: 20px;
+        border-top: 1px solid gray;
     }
 }
